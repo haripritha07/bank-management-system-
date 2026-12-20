@@ -1,0 +1,8 @@
+# Runtime data (contains customer PINs and ID details) - never upload
+accounts.dat
+transactions.txt
+
+# Compiled files
+*.exe
+*.out
+bank
